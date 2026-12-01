@@ -10,6 +10,11 @@
 * **Started:** November 2026
 * **Author:** Daniil Ozerov (8th Grade)
 * **Status:** Active prototyping & circuit simulation in Tinkercad
+
+## 🛠️ Tools & Components
+* **Simulation:** Tinkercad Circuits
+* **Microcontroller & Language:** Arduino Uno R3 (C++)
+* **Components:** Tilt sensor, piezo buzzer, push-button, LED, resistors
 ---
 
 ## 📈 Development Progress
