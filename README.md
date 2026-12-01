@@ -1,7 +1,7 @@
 # ⌚ Fall-Detection Bracelet
 
-![Status](https://shields.io)
-![Platform](https://shields.io)
+![Status](https://img.shields.io/badge/Status-Prototyping-orange)
+![Platform](https://img.shields.io/badge/Platform-Arduino-blue)
 
 **An AI-powered wearable fall-detection system designed for an elderly care charity foundation.**
 
