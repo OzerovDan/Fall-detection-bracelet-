@@ -9,7 +9,7 @@
 * **Goal:** Provide immediate emergency alerts when an elderly person falls.
 * **Started:** November 2026
 * **Author:** Daniil Ozerov (8th Grade)
-
+* **Status:** Active prototyping & circuit simulation in Tinkercad
 ---
 
 ## 📈 Development Progress
