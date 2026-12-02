@@ -5,7 +5,7 @@
 ![Focus](https://img.shields.io/badge/Focus-Elderly_Care_%26_Edge_AI-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-An open-source wearable alert bracelet designed to prevent fatal "long-lie" incidents among elderly people living alone. Currently in active prototyping in support of the **Burning Heart Charity Foundation**.
+An open-source wearable alert bracelet designed to prevent fatal outcomes when elderly people living alone fall and remain lying helplessly without aid. Currently in active prototyping in support of the **Burning Heart Charity Foundation**.
 
 ![Current Circuit Prototype](doc/02-fall-sensor-integration.png)
 
