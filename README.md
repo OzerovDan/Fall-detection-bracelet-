@@ -49,28 +49,12 @@ In 2020, my family founded the Charity Foundation to support elderly individuals
 | Iteration | Preview | Engineering Milestone |
 | :--- | :---: | :--- |
 | **v0.1** *(Nov 2026)* | <img src="doc/01-led-alert.png" width="260"> | Basic LED alert simulation in Tinkercad to test the output signal. |
-| **v0.2** *(Dec 2026)* | <img src="doc/02-fall-sensor-integration.png" width="260"> | Integrated fall sensor, 60-second immobility logic, piezo buzzer, and cancel button. |
+| **v0.2** *(Dec 2026)* | <img src="doc/02-fall-sensor-integration.png" width="260"> | Tinkercad simulation with tilt sensor, piezo buzzer, and false-alarm cancel button. |
 
 ---
 
 ### 📄 License
 Distributed under the **MIT License**. See `LICENSE` for more information.
 ---
-
-## 📈 Development Progress
-
-### Stage 1: Basic Alert Circuit (November 2026)
-Started with a simple LED alert simulation in Tinkercad to test the output signal.
-
-![Stage 1](doc/01-led-alert.png)
-*Figure 1: Initial circuit test — Arduino Uno R3 with basic LED alert indicator.*
-
----
-
-### Stage 2: Fall Sensor, Buzzer & Cancel Button (December 2026)
-Connected a tilt sensor (`TILT_PIN = 2`) to detect sudden posture changes, a piezo buzzer (`BUZZER_PIN = 8`) for sound alerts, and a cancel button (`BUTTON_PIN = 3`) with a 3-second false-alarm window.
-
-![Stage 2](doc/02-fall-sensor-integration.png)
-*Figure 2: Tinkercad simulation with tilt sensor, piezo buzzer, and false-alarm cancel button.*
 
 
