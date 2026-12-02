@@ -1,9 +1,9 @@
 # Wearable AI Fall-Detection Bracelet
 
-![Status](https://shields.io)
-![Hardware](https://shields.io)
-![Focus](https://shields.io)
-![License](https://shields.io)
+![Status](https://img.shields.io/badge/Status-Active_Prototyping-blue)
+![Hardware](https://img.shields.io/badge/Hardware-Arduino_%7C_ESP32-teal)
+![Focus](https://img.shields.io/badge/Focus-Elderly_Care_%26_Edge_AI-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 An open-source wearable alert bracelet designed to prevent fatal "long-lie" incidents among elderly people living alone. Currently in active prototyping in support of the **Burning Heart Charity Foundation**.
 
