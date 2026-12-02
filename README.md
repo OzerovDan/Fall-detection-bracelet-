@@ -55,7 +55,5 @@ In 2020, my family founded the Charity Foundation to support elderly individuals
 ---
 
 ### 📄 License
-Distributed under the **MIT License**. See `LICENSE` for more information.
----
-
+Distributed under the **MIT License**. See [LICENSE](LICENSE) for more information.
 
