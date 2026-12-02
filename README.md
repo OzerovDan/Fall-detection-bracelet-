@@ -24,7 +24,7 @@ An open-source wearable alert bracelet designed to prevent fatal "long-lie" inci
 | :--- | :--- |
 | **Arduino Uno R3** | Core microcontroller running C++ timing and state logic |
 | **Tilt Sensor** | Simulates sudden fall / posture shift |
-| **Push-Button** | Resets the 60-second countdown on false alarm |
+| **Push-Button** | Cancel false alarms and resets the alert state |
 | **Piezo Buzzer & LED** | Audio-visual warning during the countdown window |
 
 ---
