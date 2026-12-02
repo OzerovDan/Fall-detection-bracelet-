@@ -1,11 +1,14 @@
 # Wearable AI Fall-Detection Bracelet
 
+![Status](https://shields.io)
+![Hardware](https://shields.io)
+![Focus](https://shields.io)
+![License](https://shields.io)
+
 An open-source wearable alert bracelet designed to prevent fatal "long-lie" incidents among elderly people living alone. Currently in active prototyping in support of the **Burning Heart Charity Foundation**.
 
-## 🛠️ Tools & Components
-* **Simulation:** Tinkercad Circuits
-* **Microcontroller & Language:** Arduino Uno R3 (C++)
-* **Components:** Tilt sensor, piezo buzzer, push-button, LED, resistors
+![Current Circuit Prototype](doc/02-fall-sensor-integration.png)
+
 ---
 
 ### ⚙️ System Architecture & Workflow
@@ -29,7 +32,7 @@ An open-source wearable alert bracelet designed to prevent fatal "long-lie" inci
 ### 💡 Motivation
 According to the World Health Organization (WHO), falls are the second leading cause of unintentional injury deaths worldwide, with adults over 60 facing the highest risk. For elderly individuals living alone, falling without being able to reach a phone often leads to a critical "long-lie" scenario—remaining undiscovered for days.
 
-In 2020, my family founded the **Burning Heard Charity Foundation** to support elderly individuals. Witnessing this vulnerability firsthand among our beneficiaries inspired this affordable, open-source wearable alert bracelet—built initially for our foundation's volunteer network and open to anyone worldwide.
+In 2020, my family founded the Charity Foundation to support elderly individuals. Witnessing this vulnerability firsthand among our beneficiaries inspired this affordable, open-source wearable alert bracelet—built initially for our foundation's volunteer network and open to anyone worldwide.
 
 ---
 
@@ -45,8 +48,8 @@ In 2020, my family founded the **Burning Heard Charity Foundation** to support e
 
 | Iteration | Preview | Engineering Milestone |
 | :--- | :---: | :--- |
-| **v0.1** *(Nov 2026)* | <img src="images/2026_11.png" width="260"> | Basic tilt sensor + LED alert simulation in Tinkercad. |
-| **v0.2** *(Dec 2026)* | <img src="images/2026_12.png" width="260"> | Added 60-second immobility countdown, piezo buzzer, and cancel button. |
+| **v0.1** *(Nov 2026)* | <img src="doc/01-led-alert.png" width="260"> | Basic LED alert simulation in Tinkercad to test the output signal. |
+| **v0.2** *(Dec 2026)* | <img src="doc/02-fall-sensor-integration.png" width="260"> | Integrated fall sensor, 60-second immobility logic, piezo buzzer, and cancel button. |
 
 ---
 
