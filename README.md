@@ -12,9 +12,9 @@ An open-source wearable alert bracelet designed to prevent fatal "long-lie" inci
 ---
 
 ### ⚙️ System Architecture & Workflow
-1. **Fall & Immobility Detection:** Monitors sudden posture change/impact followed by **60 seconds of immobility** to eliminate false alarms from routine movements.
-2. **Local Escalation:** Triggers an on-device piezo buzzer and status LED, giving the wearer a window to cancel accidental triggers via a push-button.
-3. **Volunteer Dispatch *(In Development)*:** Automatically sends an emergency alert with the beneficiary's home address to the nearest volunteer of the **Goryashchee Serdtse Charity Foundation** via a custom **Telegram Bot**.
+1. **Stage 1 — Impact Confirmation (3s Window):** Detects a sudden tilt/drop and waits **3 seconds** to filter out brief movements, then triggers a local buzzer and LED alert on the bracelet.
+2. **Stage 2 — Immobility Escalation (60s Window):** If the wearer remains immobile and does not press the cancel button for **60 seconds** after the local alert, the system confirms an emergency.
+3. **Stage 3 — Volunteer Dispatch *(Planned)*:** Automatically notifies the nearest volunteer of the Charity Foundation via a **Telegram Bot** with the person's home address.
 
 ---
 
@@ -49,7 +49,8 @@ In 2020, my family founded the Charity Foundation to support elderly individuals
 | Iteration | Preview | Engineering Milestone |
 | :--- | :---: | :--- |
 | **v0.1** *(Nov 2026)* | <img src="doc/01-led-alert.png" width="260"> | Basic LED alert simulation in Tinkercad to test the output signal. |
-| **v0.2** *(Dec 2026)* | <img src="doc/02-fall-sensor-integration.png" width="260"> | Tinkercad simulation with tilt sensor, piezo buzzer, and false-alarm cancel button. |
+| **v0.2** *(Dec 2026)* | <img src="doc/02-fall-sensor-integration.png" width="260"> | Implemented Stage 1: tilt detection, 3-second confirmation window, local piezo alarm, and cancel button. |
+| **v0.3** *(Planned)* | *In progress* | Adding Stage 2: 60-second immobility escalation timer after the initial local alert. |
 
 ---
 
