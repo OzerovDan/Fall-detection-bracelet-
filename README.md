@@ -1,16 +1,13 @@
-# ⌚ Fall-Detection Bracelet
+# Wearable AI Fall-Detection Bracelet
 
-![Status](https://img.shields.io/badge/Status-Prototyping-orange)
-![Platform](https://img.shields.io/badge/Platform-Arduino-blue)
+![Status](https://shields.io)
+![Hardware](https://shields.io)
+![Focus](https://shields.io)
+![License](https://shields.io)
 
-**An AI-powered wearable fall-detection system designed for an elderly care charity foundation.**
+An open-source wearable alert bracelet designed to prevent fatal "long-lie" incidents among elderly people living alone. Currently in active prototyping in support of the **Burning Heart Charity Foundation**.
 
-## 🎯 About the Project
-* **Goal:** Provide immediate emergency alerts when an elderly person falls.
-* **Started:** November 2026
-* **Author:** Daniil Ozerov (8th Grade)
-* **Status:** Active prototyping & circuit simulation in Tinkercad
-
+![Current Circuit Prototype](images/current_circuit.png)
 ## 🛠️ Tools & Components
 * **Simulation:** Tinkercad Circuits
 * **Microcontroller & Language:** Arduino Uno R3 (C++)
